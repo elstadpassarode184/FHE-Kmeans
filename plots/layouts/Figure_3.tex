@@ -1,0 +1,21 @@
+% Compile with XeLaTeX and elsarticle, then crop to the drawing bounds.
+\documentclass[5p,times]{elsarticle}
+\usepackage{amsmath,amssymb,stmaryrd,booktabs,array,calc}
+\begin{document}
+\onecolumn
+\pagestyle{empty}\thispagestyle{empty}
+\begingroup
+\centering
+\small\setlength{\tabcolsep}{6pt}\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}l*{8}{c}@{}}
+\toprule
+Slot \(r\) & 0 & 1 & 2 & 3 & 4 & 5 & 6 & 7\\ \midrule
+Coordinates across iterations & \(v_{00}\)&\(v_{01}\)&\(v_{10}\)&\(v_{11}\)&0&0&0&0\\
+Extract slot 2 and rotate to slot 0 & \(v_{10}\)&0&0&0&0&0&0&0\\
+Broadcast to \(L_b=4\) slots & \(v_{10}\)&\(v_{10}\)&\(v_{10}\)&\(v_{10}\)&0&0&0&0\\ \midrule
+Weighted coordinate sums & \(\widetilde A_{00}\)&\(\widetilde A_{01}\)&\(\widetilde A_{10}\)&\(\widetilde A_{11}\)&0&0&0&0\\
+Reciprocal inputs & \(\widetilde W_0\)&\(\widetilde W_0\)&\(\widetilde W_1\)&\(\widetilde W_1\)&\(c\)&\(c\)&\(c\)&\(c\)\\
+\bottomrule
+\end{tabular}
+\par\endgroup
+\end{document}

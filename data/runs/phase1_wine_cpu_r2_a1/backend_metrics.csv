@@ -1,0 +1,2 @@
+backend,omp_max_threads,openfhe_machine_threads,setup_seconds,feature_encrypt_seconds,centroid_init_seconds,plaintext_reference_seconds,training_seconds,weight_seconds,centroid_seconds,final_centroid_decrypt_seconds,fhe_eval_seconds,application_seconds,host_peak_rss_mib,process_cpu_seconds,process_gpu_peak_sampled_mib,gpu_memory_samples
+cpu,28,28,11.65099704,8.5723396249999997,0.63209424700000005,0.00017531900000000001,2016.5699819209999,1066.840257347,949.71175388100005,0.248810001,101.109348621,2140.2691968260001,55144.71484375,31565.935785999998,0,1654

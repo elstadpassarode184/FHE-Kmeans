@@ -1,0 +1,9 @@
+\begin{table}[H]\centering\small
+\caption{Predictions and switching thresholds in the later batch. Savings and thresholds are in seconds per iteration.}\label{supp:ranks}
+\begin{tabular}{@{}lrr ll rr@{}}\toprule
+ & \multicolumn{2}{c}{Prediction MAPE (\%)} & \multicolumn{2}{c}{Top-ranked layout} & \multicolumn{2}{c}{Relative to per-cluster}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(l){6-7}
+Dataset & Primitive & Full update & Primitive & Full score & Expected saving & Threshold\\\midrule
+Iris & 8.64 & 0.63 & Joint & Joint & 0.0308 & 0.0161\\
+Wine & 10.45 & 11.03 & Per-cluster & Grouped \(G=2\) & 0.2297 & 0.3857\\\bottomrule
+\end{tabular}\end{table}

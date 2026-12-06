@@ -1,0 +1,21 @@
+{
+  "FIDESlib_evaluation_unit_commit": "fa972864ae8d624e77d3ac6ad31a1d40ef1c4d0c",
+  "OpenFHE_evaluation_unit_commit": "dd8d3740604473c1fb0adec3ca1a0fa5f0cf9964",
+  "historical_FIDESlib_library_sha256": "14308b017f3386640359359dd0b37ebf02c1c670c49521c08d65fe8731e1500c",
+  "corrected_FIDESlib_library_sha256": "37820555719f653b12cbcf233c0efa35bbe6366cbdb5419a7483bf351b112ef2",
+  "archived_evaluation_unit_sha256": "f03b07244bebc5461756d7344c814b84739f731761d398dcddfd59d6bd66c153",
+  "corrected_evaluation_unit_sha256": "29711755ed4ae65b6b259e19bf43b047cb2b7ed3b1981a104851d68592ef5fd3",
+  "affine_patch_sha256": "05f12eff0cd0b054bfec95907987f75d580cbf16259bbae62087e764b9c0097a",
+  "applications": {
+    "backend": "10f44ed5998c7fd45027b6f1331085350b430185004081098b42bfc53db60145",
+    "storage": "deeb32636a211ca8fe80b4599558fb43f8bcdc149a12b171df6fba3bf16860ed",
+    "three_paths": "7399c3df3ff469f35ce69ad47012d2864ada6391e3c1a82f7f5a5a0fc49fe46e",
+    "capacity": "c68470f9d9c384397a2714e8126b122cfc7c7f5fbc1357ed262974a8717b67d9",
+    "normalization": "2633363450d1f550289e32371264d4497b295bc7ad12b4fda3359cf382cecd86"
+  },
+  "archived_OpenFHE_static_libraries": {
+    "libOPENFHEbinfhe_static.a": "e2f029998c4db8bb778d56f0c2304f245c699bd1bec2fccc593d7b7a3a975260",
+    "libOPENFHEcore_static.a": "fbf83ac819ca893e895875a20b9d4230070f84c8c11ba814b8d94576863fec1a",
+    "libOPENFHEpke_static.a": "9a80c7c99abdea0cf61d6c06af50f6180de267cfb0cd30dd0b09a1e42e9e9a6f"
+  }
+}

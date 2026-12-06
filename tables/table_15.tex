@@ -1,0 +1,18 @@
+\begin{table*}[!tb]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Three layout paths in one executable, three runs per path. Times and peak host RSS are arithmetic means with sample standard deviations. For GPU memory, we summed the two devices' readings at each sampling instant and averaged the resulting per-run peaks.}\label{tab:matched-layout-ablation}
+\begin{tabular}{@{}lcrrrrr@{}}
+\toprule
+Dataset & Path & Training (s) & Application (s) & Full process (s) & Host (GiB) & GPU (GiB) \\
+\midrule
+Iris & A & 33.23\(\,\pm\,\)0.02 & 75.35\(\,\pm\,\)0.15 & 77.87\(\,\pm\,\)0.35 & 19.31\(\,\pm\,\)0.04 & 27.81 \\
+ & B & 28.91\(\,\pm\,\)0.04 & 69.09\(\,\pm\,\)0.05 & 71.58\(\,\pm\,\)0.05 & 19.17\(\,\pm\,\)0.04 & 26.56 \\
+ & C & 27.46\(\,\pm\,\)0.09 & 67.66\(\,\pm\,\)0.21 & 70.29\(\,\pm\,\)0.26 & 19.20\(\,\pm\,\)0.04 & 26.56 \\
+Wine & A & 68.95\(\,\pm\,\)0.06 & 123.36\(\,\pm\,\)0.26 & 126.05\(\,\pm\,\)0.31 & 21.05\(\,\pm\,\)0.00 & 28.81 \\
+ & B & 65.49\(\,\pm\,\)0.06 & 117.83\(\,\pm\,\)0.26 & 120.49\(\,\pm\,\)0.39 & 20.91\(\,\pm\,\)0.00 & 27.69 \\
+ & C & 64.66\(\,\pm\,\)0.06 & 116.94\(\,\pm\,\)0.01 & 119.72\(\,\pm\,\)0.03 & 20.97\(\,\pm\,\)0.01 & 27.56 \\
+\bottomrule
+\end{tabular}
+\end{table*}

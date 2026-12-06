@@ -1,0 +1,18 @@
+\begin{table*}[!tbp]
+\centering\small
+\setlength{\tabcolsep}{2.5pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Execution conditions by comparison. Parentheses give the first eight hexadecimal digits of the executable's SHA-256 hash. Each run used a separate process.}\label{tab:t06}
+\begin{tabular}{@{}p{.207\linewidth}p{.208\linewidth}p{.467\linewidth}r@{}}
+\toprule
+Comparison (tables) & Active slots / GPUs & Executable and repetitions & Processes \\
+\midrule
+Backend (9, 10) & GPU side, 256 / 1 or 1024 / 2 & Same executable (\texttt{10f44ed5}), three runs on each backend per dataset & 18 \\
+Centroid storage (11, 12) & 256 or 1024 / 2 & Same executable (\texttt{deeb3263}), three runs per layout per dataset & 18 \\
+Normalization (13, 14) & 256 / 1 or 1024 / 2 & Same executable (\texttt{26333634}), three pairs each for Iris and Wine, one each for the other datasets & 16 \\
+Three layouts (15) & 256 / 2 & Same executable (\texttt{7399c3df}), three sets of three paths per shape & 18 \\
+Cross-block capacity (16) & 256 or 1024 / 2 & Same executable (\texttt{c68470f9}), three runs per configuration & 12 \\
+Quality example (18) & 1024 / 2 & One run with our executable from Table 16 (\texttt{c68470f9}) & 1 \\
+\bottomrule
+\end{tabular}
+\end{table*}

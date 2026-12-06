@@ -1,0 +1,48 @@
+table,dataset,repeat,left,right,matched,samples,max_coordinate_delta,coordinate_precision
+9,iris,1,phase1_iris_cpu_r1_a1,phase1_iris_gpu_r1_a1,150,150,0.000115324056506938,final coordinate file
+9,iris,2,phase1_iris_cpu_r2_a1,phase1_iris_gpu_r2_a1,150,150,0.0001858204232021432,final coordinate file
+9,iris,3,phase1_iris_cpu_r3_a1,phase1_iris_gpu_r3_a1,150,150,0.00021469702906196098,final coordinate file
+9,wine,1,phase1_wine_cpu_r1_a1,phase1_wine_gpu_r1_a1,178,178,0.00018365449480739482,final coordinate file
+9,wine,2,phase1_wine_cpu_r2_a1,phase1_wine_gpu_r2_a1,178,178,0.0001697489342302183,final coordinate file
+9,wine,3,phase1_wine_cpu_r3_a1,phase1_wine_gpu_r3_a1,178,178,0.0001725566208749807,final coordinate file
+9,breast_cancer,1,phase1_breast_cancer_cpu_r1_a1,phase1_breast_cancer_gpu_r1_a1,569,569,0.00023163139483239892,final coordinate file
+9,breast_cancer,2,phase1_breast_cancer_cpu_r2_a1,phase1_breast_cancer_gpu_r2_a1,569,569,0.00026401959276314835,final coordinate file
+9,breast_cancer,3,phase1_breast_cancer_cpu_r3_a1,phase1_breast_cancer_gpu_r3_a1,569,569,0.0002055639980195756,final coordinate file
+11,iris,1,t11_layout_per_cluster_01_a1,t11_layout_packed_01_a1,150,150,0.000172000000000061,archived display precision (about six significant digits)
+11,iris,2,t11_layout_per_cluster_02_retry_a1,t11_layout_packed_02_a1,150,150,0.00015999999999993797,archived display precision (about six significant digits)
+11,iris,3,t11_layout_per_cluster_03_a1,t11_layout_packed_03_a1,150,150,0.00015999999999999348,archived display precision (about six significant digits)
+11,wine,1,t11_layout_wine_per_cluster_01_retry_a1,t11_layout_wine_packed_01_a1,178,178,0.00017799999999998373,archived display precision (about six significant digits)
+11,wine,2,t11_layout_wine_per_cluster_02_a1,t11_layout_wine_packed_02_a1,178,178,0.00025399999999997647,archived display precision (about six significant digits)
+11,wine,3,t11_layout_wine_per_cluster_03_a1,t11_layout_wine_packed_03_retry_a4,178,178,0.00019099999999994122,archived display precision (about six significant digits)
+11,breast_cancer,1,t11_layout_breast_per_cluster_01_retry_a1,t11_layout_breast_packed_01_a1,569,569,0.00022900000000000698,archived display precision (about six significant digits)
+11,breast_cancer,2,t11_layout_breast_per_cluster_02_a1,t11_layout_breast_packed_02_a1,569,569,0.00023200000000000998,archived display precision (about six significant digits)
+11,breast_cancer,3,t11_layout_breast_per_cluster_03_a1,t11_layout_breast_packed_03_a1,569,569,0.00017000000000000348,archived display precision (about six significant digits)
+15,iris,1,t15_layout_r1_iris_a_a1,t15_layout_r1_iris_b_a1,150,150,0.00021479881754826735,final coordinate file
+15,iris,1,t15_layout_r1_iris_b_a1,t15_layout_r1_iris_c_a1,150,150,0.0002118374619157759,final coordinate file
+15,iris,1,t15_layout_r1_iris_a_a1,t15_layout_r1_iris_c_a1,150,150,0.00017891975613382183,final coordinate file
+15,iris,2,t15_layout_r2_iris_a_a1,t15_layout_r2_iris_b_a1,150,150,0.00021220262892196473,final coordinate file
+15,iris,2,t15_layout_r2_iris_b_a1,t15_layout_r2_iris_c_a1,150,150,0.00019787611339466826,final coordinate file
+15,iris,2,t15_layout_r2_iris_a_a1,t15_layout_r2_iris_c_a1,150,150,0.0001590378920294233,final coordinate file
+15,iris,3,t15_layout_r3_iris_a_a1,t15_layout_r3_iris_b_a1,150,150,0.00015306862863107007,final coordinate file
+15,iris,3,t15_layout_r3_iris_b_a1,t15_layout_r3_iris_c_a1,150,150,0.00016072783417819814,final coordinate file
+15,iris,3,t15_layout_r3_iris_a_a1,t15_layout_r3_iris_c_a1,150,150,0.00016577471047840575,final coordinate file
+15,wine,1,t15_layout_r1_wine_a_a1,t15_layout_r1_wine_b_a1,178,178,0.00021345656457133488,final coordinate file
+15,wine,1,t15_layout_r1_wine_b_a1,t15_layout_r1_wine_c_a1,178,178,0.00017125161235898023,final coordinate file
+15,wine,1,t15_layout_r1_wine_a_a1,t15_layout_r1_wine_c_a1,178,178,0.00015652157743273332,final coordinate file
+15,wine,2,t15_layout_r2_wine_a_a1,t15_layout_r2_wine_b_a1,178,178,0.000270259888421831,final coordinate file
+15,wine,2,t15_layout_r2_wine_b_a1,t15_layout_r2_wine_c_a1,178,178,0.00022509550659038924,final coordinate file
+15,wine,2,t15_layout_r2_wine_a_a1,t15_layout_r2_wine_c_a1,178,178,0.00019036014763035292,final coordinate file
+15,wine,3,t15_layout_r3_wine_a_a1,t15_layout_r3_wine_b_a1,178,178,0.00022110109562120672,final coordinate file
+15,wine,3,t15_layout_r3_wine_b_a1,t15_layout_r3_wine_c_a1,178,178,0.00014978812879912207,final coordinate file
+15,wine,3,t15_layout_r3_wine_a_a1,t15_layout_r3_wine_c_a1,178,178,0.00016305133380589698,final coordinate file
+16,n1000,1,t16_fixeddual_r1_n1000_s256_a1,t16_fixeddual_r1_n1000_s1024_a1,1000,1000,0.0001998413375411956,final coordinate file
+16,n1000,2,t16_fixeddual_r2_n1000_s256_a1,t16_fixeddual_r2_n1000_s1024_a1,1000,1000,0.00023897560115082594,final coordinate file
+16,n1000,3,t16_fixeddual_r3_n1000_s256_a1,t16_fixeddual_r3_n1000_s1024_a1,1000,1000,0.0002075908189228537,final coordinate file
+13,iris,1,t13_iris_r1_legacy_a1,t13_iris_r1_joint_a1,150,150,0.0001765035335290488,final coordinate file
+13,iris,2,t13_iris_r2_joint_a1,t13_iris_r2_legacy_a1,150,150,0.00017930181420366953,final coordinate file
+13,iris,3,t13_iris_r3_legacy_a1,t13_iris_r3_joint_a1,150,150,0.0001415427272307701,final coordinate file
+13,breast_cancer,1,t13_breast_cancer_r1_legacy_a1,t13_breast_cancer_r1_joint_a1,569,569,0.0002471792024008046,final coordinate file
+13,twodiamonds,1,t13_twodiamonds_r1_legacy_a1,t13_twodiamonds_r1_joint_a1,800,800,0.00015907952944431523,final coordinate file
+13,wine,1,t13_wine_r1_legacy_a1,t13_wine_r1_joint_a1,178,178,0.00022657298322703578,final coordinate file
+13,wine,2,t13_wine_r2_joint_a1,t13_wine_r2_legacy_a1,178,178,0.00015586535241221555,final coordinate file
+13,wine,3,t13_wine_r3_legacy_a1,t13_wine_r3_joint_a1,178,178,0.00017912086174248776,final coordinate file

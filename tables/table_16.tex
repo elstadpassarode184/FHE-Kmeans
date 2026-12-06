@@ -1,0 +1,17 @@
+\begin{table*}[!tb]
+\centering\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Cross-block execution on a fixed pair of GPUs, three runs per configuration. Times and peak host RSS are means with sample standard deviations. GPU memory is the mean sampled peak of the simultaneous two-device total. Agreement is the lowest of the three final assignment agreements with the exact plaintext reference.}\label{tab:t14}
+\begin{tabular}{@{}rrrrrrrrrr@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{Time (s)} & \multicolumn{2}{c}{Peak memory (GiB)} & \\
+\cmidrule(lr){5-7}\cmidrule(lr){8-9}\(N\) & Slots & Blocks & Tail samples & Training & Application & Full process & Host & GPU & Agreement (\%) \\
+\midrule
+1000 & 256 & 4 & 232 & 165.93\(\,\pm\,\)0.34 & 239.61\(\,\pm\,\)0.59 & 242.42\(\,\pm\,\)0.51 & 21.88\(\,\pm\,\)0.01 & 26.8125 & 100.00 \\
+1000 & 1024 & 1 & 1000 & 46.32\(\,\pm\,\)0.04 & 105.82\(\,\pm\,\)0.06 & 108.96\(\,\pm\,\)0.22 & 28.29\(\,\pm\,\)0.01 & 37.0625 & 100.00 \\
+5000 & 1024 & 5 & 904 & 219.02\(\,\pm\,\)0.27 & 316.95\(\,\pm\,\)0.26 & 320.14\(\,\pm\,\)0.38 & 30.78\(\,\pm\,\)0.01 & 37.0625 & 100.00 \\
+10000 & 1024 & 10 & 784 & 435.19\(\,\pm\,\)0.52 & 580.75\(\,\pm\,\)0.74 & 584.07\(\,\pm\,\)0.56 & 33.84\(\,\pm\,\)0.01 & 37.1250 & 99.99 \\
+\bottomrule
+\end{tabular}
+\end{table*}

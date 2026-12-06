@@ -1,0 +1,21 @@
+% Compile with XeLaTeX and elsarticle, then crop to the drawing bounds.
+\documentclass[5p,times]{elsarticle}
+\usepackage{amsmath,amssymb,stmaryrd,booktabs,array,calc}
+\begin{document}
+\onecolumn
+\pagestyle{empty}\thispagestyle{empty}
+\begingroup
+\centering\small
+\begin{tabular}{@{}c@{}}
+Read the same starting centroid ciphertext for every block\\
+\(\downarrow\)\\
+\shortstack{For each block, compute and bootstrap the weights,\\then mask them using its sample count \(n_b\)}\\
+\(\downarrow\)\\
+\shortstack{Reduce and accumulate the raw numerators and\\denominators, both in \(kD+j\) order}\\
+\(\downarrow\)\\
+\shortstack{Once the sample count reaches \(N\),\\fill the unused denominator slots}\\
+\(\downarrow\)\\
+\shortstack{Normalize jointly once, apply the relaxed update,\\and refresh the centroids}\\
+\end{tabular}
+\par\endgroup
+\end{document}

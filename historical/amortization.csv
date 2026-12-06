@@ -1,0 +1,5 @@
+dataset,baseline,chosen,calibration_wall_s,measured_baseline_minus_auto_wall_s,strict_break_even_measured,forced_baseline_minus_chosen_wall_s,strict_break_even_forced,chosen_minus_baseline_centroid_s
+wine,legacy,legacy,454.0959275588393,1.7809801998858603,255,0.0,,0.0
+wine,joint,legacy,454.0959275588393,1.7838564518218192,255,0.0028762519359588623,157878,0.22745686433333034
+iris,legacy,joint,264.7883519753814,0.18411701948692638,1439,0.15004075163354713,1765,-0.18019196966666762
+iris,joint,joint,264.7883519753814,0.03407626785337925,7771,0.0,,0.0

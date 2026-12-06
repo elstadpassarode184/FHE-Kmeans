@@ -1,0 +1,17 @@
+\begin{table*}[!tbp]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Datasets and preprocessing}\label{tab:t05}
+\begin{tabular}{@{}lrrrp{.42\linewidth}@{}}
+\toprule
+Dataset & Samples \(N\) & Features \(D\) & Centroids \(K\) & Preprocessing \\
+\midrule
+Iris~\citep{ref11} & 150 & 4 & 3 & Standardize each feature, then clip \\
+Wine~\citep{ref12} & 178 & 13 & 3 & Standardize each feature, then clip \\
+Breast Cancer~\citep{ref13} & 569 & 30 & 2 & Standardize each feature, then clip \\
+TwoDiamonds & 800 & 2 & 2 & Scale by the diagonal of the original bounding box \\
+Synthetic & 1000 / 5000 / 10000 & 8 & 3 & Three prefixes of one sequence, each standardized and clipped separately \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,2 @@
+dataset,init_mode,seed,initial_indices,samples,features,clusters,iterations,relaxation,gamma,plaintext_sse,plaintext_acc_pct
+wine,kmeans++,1,23;21;82,178,13,3,5,0.29999999999999999,0.060614084556368894,1915.0230671195081,65.730337078651687

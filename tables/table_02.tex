@@ -1,0 +1,23 @@
+\begin{table}[ht]
+\centering
+\small
+\setlength{\tabcolsep}{3.5pt}
+\renewcommand{\arraystretch}{1.14}
+\caption{Principal symbols}\label{tab:t02}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{(\linewidth-2\tabcolsep)*\real{0.295}}>{\raggedright\arraybackslash}p{(\linewidth-2\tabcolsep)*\real{0.705}}@{}}
+\toprule
+Symbol & Meaning \\
+\midrule
+\(N,D,K,T\) & Number of samples, feature dimension, number of centroids maintained, and number of iterations, respectively \\
+\(S\) & Number of active slots configured per ciphertext \\
+\(B=\lceil N/S\rceil\) & Number of sample blocks \\
+\(x_i,\mu_k^{(t)}\) & Sample \(i\) and centroid \(k\) at the start of iteration \(t\) of the exact Gaussian update \\
+\(\gamma,\alpha\) & Distance decay parameter and relaxation coefficient \\
+\(A_{kj}^{(t)},W_k^{(t)}\) & Weighted sum of coordinate \(j\) and weight sum, both for centroid \(k\) \\
+\(\widetilde\mu,\widetilde A,\widetilde W\) & Centroids and statistics of the ideal polynomial update in exact arithmetic \\
+\(\widehat\mu\) & Centroid coordinates after CKKS decryption and decoding \\
+\(\Delta, H\) & Euclidean diameter of the preprocessed samples and squared-distance scale for calibration \\
+\(G\) & Maximum number of centroids in one joint normalization group \\
+\bottomrule
+\end{tabular}
+\end{table}

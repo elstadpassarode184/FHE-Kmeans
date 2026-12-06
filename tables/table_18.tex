@@ -1,0 +1,19 @@
+\begin{table*}[!tb]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Separate runs with two update rules on TwoDiamonds (800 two-dimensional samples, two centroids)}\label{tab:t17}
+\begin{tabular}{@{}p{.285\linewidth}p{.35\linewidth}p{.32\linewidth}@{}}
+\toprule
+Measurement or condition & COPPk-means reproduction & Our run \\
+\midrule
+Update rule & Hard assignments by approximate argmin & Continuous Gaussian weights \\
+Initial rows (zero-based) & first\_k, rows 0 and 1 & kmeans++, seed 29, rows 464 and 214 \\
+Updates & 10 (11 assignments including the final one) & 5 \\
+Backend and ring dimension & CPU, Lattigo, residual ring 32768, bootstrapping ring 65536 & Two GPUs, FIDESlib, ring dimension 131072 \\
+ACC against true labels & 800/800 (100\%) & 795/800 (99.375\%) \\
+Updates / final evaluation (s) & 844.531 / 55.060 & 13.668 / 0.763 \\
+Application / full process (s) & 899.592 / 982.691 & 58.422 / 60.930 \\
+\bottomrule
+\end{tabular}
+\end{table*}

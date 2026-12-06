@@ -1,0 +1,4 @@
+﻿run_id,SampleID,exact_cluster,fhe_cluster
+t16_fixeddual_r1_n10000_s1024_a1,3685,0,1
+t16_fixeddual_r2_n10000_s1024_a1,3685,0,1
+t16_fixeddual_r3_n10000_s1024_a1,3685,0,1

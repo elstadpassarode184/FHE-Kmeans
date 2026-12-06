@@ -1,0 +1,15 @@
+\begin{table}[!tbp]
+\centering\footnotesize
+\setlength{\tabcolsep}{2.2pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Five-iteration training time (seconds) on matched backends, three runs per backend}\label{tab:t08}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Dataset & CPU & GPU & Speedup (\(\times\)) \\
+\midrule
+Iris & 1302.324\(\,\pm\,\)73.405 & 17.899\(\,\pm\,\)0.090 & 72.76 \\
+Wine & 2009.655\(\,\pm\,\)19.485 & 44.875\(\,\pm\,\)0.047 & 44.78 \\
+Breast Cancer & 2860.761\(\,\pm\,\)135.539 & 94.794\(\,\pm\,\)0.033 & 30.18 \\
+\bottomrule
+\end{tabular}
+\end{table}

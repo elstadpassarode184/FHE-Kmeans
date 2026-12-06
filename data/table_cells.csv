@@ -1,0 +1,335 @@
+table,group,column,latex_cell,unrounded
+4,密码参数,环维数／乘法深度,131072／38,131072 | 38
+4,密码参数,缩放模数／首模数,59 位／60 位,59 | 60
+4,密码参数,自举层级预算,"\([4,4]\)",4 | 4
+4,密码参数,自举后可用层级,16,16
+4,密码参数,活动槽位,256 或 1024,256 | 1024
+4,密码参数,混合密钥切换的 \(Q\) 分区数,3,3
+4,密码参数,\(Q\) 链／辅助 \(P\) 基素数个数,39／13,39 | 13
+5,iris,N,150,150
+5,iris,D,4,4
+5,iris,K,3,3
+5,wine,N,178,178
+5,wine,D,13,13
+5,wine,K,3,3
+5,breast_cancer,N,569,569
+5,breast_cancer,D,30,30
+5,breast_cancer,K,2,2
+5,twodiamonds,N,800,800
+5,twodiamonds,D,2,2
+5,twodiamonds,K,2,2
+5,合成前缀,N,1000／5000／10000,1000 | 5000 | 10000
+5,合成前缀,D,8,8
+5,合成前缀,K,3,3
+6,9,唯一进程,18,18
+6,11,唯一进程,18,18
+6,13,唯一进程,16,16
+6,15,唯一进程,18,18
+6,16,唯一进程,12,12
+6,18,唯一进程,1,1
+7,iris,active_slots,256,256
+7,iris,exp_degree,17,17
+7,iris,inv_degree,319,319
+7,iris,max_relative_error,0.000254385,0.000254385
+7,wine,active_slots,256,256
+7,wine,exp_degree,17,17
+7,wine,inv_degree,319,319
+7,wine,max_relative_error,0.000254385,0.000254385
+7,breast_cancer,active_slots,1024,1024
+7,breast_cancer,exp_degree,17,17
+7,breast_cancer,inv_degree,319,319
+7,breast_cancer,max_relative_error,0.000254385,0.000254385
+7,twodiamonds,active_slots,1024,1024
+7,twodiamonds,exp_degree,17,17
+7,twodiamonds,inv_degree,319,319
+7,twodiamonds,max_relative_error,0.000254385,0.000254385
+8,iris,sse/5,246.66,246.65651195907293
+8,iris,sse/20,522.51,522.5119323872252
+8,iris,acc_pct/5,94.67,94.66666666666667
+8,iris,acc_pct/20,69.33,69.33333333333333
+8,iris,center_shift_l2/5,0.23795,0.23794542159288215
+8,iris,center_shift_l2/20,0.06261,0.0626133708704677
+8,wine,sse/5,1713.29,1713.2903045105722
+8,wine,sse/20,2255.80,2255.800505696921
+8,wine,acc_pct/5,74.72,74.71910112359551
+8,wine,acc_pct/20,71.35,71.34831460674157
+8,wine,center_shift_l2/5,0.62575,0.6257475718101372
+8,wine,center_shift_l2/20,0.02875,0.028748247662723176
+8,breast_cancer,sse/5,11902.31,11902.31290802897
+8,breast_cancer,sse/20,16144.08,16144.076658295318
+8,breast_cancer,acc_pct/5,90.86,90.86115992970123
+8,breast_cancer,acc_pct/20,86.99,86.99472759226714
+8,breast_cancer,center_shift_l2/5,1.02145,1.0214492585208177
+8,breast_cancer,center_shift_l2/20,0.02569,0.025689896353135202
+9,iris,cpu,"1302.324\(\,\pm\,\)73.405",1302.3243168603333 | 73.40539352035536
+9,iris,gpu,"17.899\(\,\pm\,\)0.090",17.899371286333334 | 0.08964725193793839
+9,iris,加速比,72.76,72.75810395947784
+9,wine,cpu,"2009.655\(\,\pm\,\)19.485",2009.6548657923333 | 19.485359591128
+9,wine,gpu,"44.875\(\,\pm\,\)0.047",44.87520471766667 | 0.04739654565295299
+9,wine,加速比,44.78,44.783191039152264
+9,breast_cancer,cpu,"2860.761\(\,\pm\,\)135.539",2860.7613304483334 | 135.5387241625601
+9,breast_cancer,gpu,"94.794\(\,\pm\,\)0.033",94.79422990399999 | 0.033374811314067526
+9,breast_cancer,加速比,30.18,30.1786441363096
+10,iris,cpu,"1353.385\(\,\pm\,\)74.587",1353.3848823286633 | 74.5868844480235
+10,iris,gpu,"58.633\(\,\pm\,\)0.465",58.632658462001324 | 0.4651467901756443
+10,iris,加速比,23.08,23.082441046158014
+10,wine,cpu,"2130.233\(\,\pm\,\)30.148",2130.2333376439833 | 30.147804717203496
+10,wine,gpu,"96.526\(\,\pm\,\)0.055",96.52609617901423 | 0.05468965503177392
+10,wine,加速比,22.07,22.068988822393898
+10,breast_cancer,cpu,"3108.732\(\,\pm\,\)111.065",3108.7317676216867 | 111.065320899229
+10,breast_cancer,gpu,"175.339\(\,\pm\,\)0.951",175.33872820832767 | 0.9505290700397732
+10,breast_cancer,加速比,17.73,17.72986378644235
+11,iris,packed,"27.522\(\,\pm\,\)0.094",27.522107895 | 0.09386343040852466
+11,iris,per_cluster,"31.629\(\,\pm\,\)0.088",31.628949575333333 | 0.08813143028385663
+11,iris,减少率,12.98,12.984439051798802
+11,wine,packed,"61.098\(\,\pm\,\)0.117",61.09831644533333 | 0.1165266103227297
+11,wine,per_cluster,"65.503\(\,\pm\,\)0.913",65.50345986533333 | 0.9129461555181686
+11,wine,减少率,6.73,6.725054568195943
+11,breast_cancer,packed,"91.649\(\,\pm\,\)0.756",91.64911940033333 | 0.7564078509394785
+11,breast_cancer,per_cluster,"92.950\(\,\pm\,\)0.344",92.94955971333333 | 0.3436016014402685
+11,breast_cancer,减少率,1.40,1.3990817353096596
+12,iris,centroid_bootstraps,5／15,5 | 15
+12,iris,explicit_training_rotations,1280／1200,1280 | 1200
+12,wine,centroid_bootstraps,5／15,5 | 15
+12,wine,explicit_training_rotations,4200／3900,4200 | 3900
+12,breast_cancer,centroid_bootstraps,5／10,5 | 10
+12,breast_cancer,explicit_training_rotations,7820／7520,7820 | 7520
+13,iris,独立配对数,3,3
+13,iris,legacy,"17.166\(\,\pm\,\)0.106",17.165997147666666 | 0.10632872290324843
+13,iris,joint,"17.089\(\,\pm\,\)0.020",17.08852042266667 | 0.020042793411586303
+13,iris,reduction_pct,\(+\)0.45,0.45133833084975983
+13,wine,独立配对数,3,3
+13,wine,legacy,"43.299\(\,\pm\,\)0.321",43.29887720866667 | 0.320518900167851
+13,wine,joint,"43.096\(\,\pm\,\)0.431",43.096262931666665 | 0.431202135293812
+13,wine,reduction_pct,\(+\)0.47,0.4679434896742496
+13,breast_cancer,独立配对数,1,1
+13,breast_cancer,legacy,88.047,88.046892287
+13,breast_cancer,joint,94.190,94.190035162
+13,breast_cancer,reduction_pct,\(-\)6.98,-6.977126296491698
+13,twodiamonds,独立配对数,1,1
+13,twodiamonds,legacy,15.121,15.121130011
+13,twodiamonds,joint,13.759,13.759237831
+13,twodiamonds,reduction_pct,\(+\)9.01,9.006550297558979
+14,iris,独立配对数,3,3
+14,iris,legacy,"60.878\(\,\pm\,\)0.990",60.87788400799036 | 0.9903672219978605
+14,iris,joint,"59.944\(\,\pm\,\)1.667",59.943951602326706 | 1.6673584321897215
+14,iris,change_pct,\(-\)1.53,-1.534107863441958
+14,wine,独立配对数,3,3
+14,wine,legacy,"95.800\(\,\pm\,\)1.506",95.79955539633131 | 1.5056842516272997
+14,wine,joint,"95.845\(\,\pm\,\)3.706",95.84540930733783 | 3.7057633094443463
+14,wine,change_pct,\(+\)0.05,0.04786442986799422
+14,breast_cancer,独立配对数,1,1
+14,breast_cancer,legacy,165.124,165.12382845504908
+14,breast_cancer,joint,174.486,174.48585218196968
+14,breast_cancer,change_pct,\(+\)5.67,5.669698803930756
+14,twodiamonds,独立配对数,1,1
+14,twodiamonds,legacy,66.472,66.47166837996338
+14,twodiamonds,joint,67.323,67.32288093998795
+14,twodiamonds,change_pct,\(+\)1.28,1.2805644581671993
+15,iris/a,training_seconds,"33.23\(\,\pm\,\)0.02",33.229570007 | 0.024809741197673964
+15,iris/a,total_seconds,"75.35\(\,\pm\,\)0.15",75.35189577033333 | 0.1477670524361391
+15,iris/a,process_wall_seconds,"77.87\(\,\pm\,\)0.35",77.87121633601298 | 0.3509847456629433
+15,iris/a,host_peak_gib,"19.31\(\,\pm\,\)0.04",19.308945973697917 | 0.042961776411220336
+15,iris/a,sampled_vram_peak_gib,27.81,27.8125
+15,iris/b,training_seconds,"28.91\(\,\pm\,\)0.04",28.913617633999998 | 0.04448759118984999
+15,iris/b,total_seconds,"69.09\(\,\pm\,\)0.05",69.087686801 | 0.04742362842936293
+15,iris/b,process_wall_seconds,"71.58\(\,\pm\,\)0.05",71.5796666596628 | 0.05440488291902706
+15,iris/b,host_peak_gib,"19.17\(\,\pm\,\)0.04",19.17166900638021 | 0.04484234495213276
+15,iris/b,sampled_vram_peak_gib,26.56,26.5625
+15,iris/c,training_seconds,"27.46\(\,\pm\,\)0.09",27.463140879666668 | 0.09058996673731615
+15,iris/c,total_seconds,"67.66\(\,\pm\,\)0.21",67.65713265166667 | 0.21415835915695483
+15,iris/c,process_wall_seconds,"70.29\(\,\pm\,\)0.26",70.29447035567136 | 0.2572260334403397
+15,iris/c,host_peak_gib,"19.20\(\,\pm\,\)0.04",19.201011657714844 | 0.040620814758739854
+15,iris/c,sampled_vram_peak_gib,26.56,26.5625
+15,wine/a,training_seconds,"68.95\(\,\pm\,\)0.06",68.95289446733334 | 0.0624932004208379
+15,wine/a,total_seconds,"123.36\(\,\pm\,\)0.26",123.35504454233333 | 0.2586348157145537
+15,wine/a,process_wall_seconds,"126.05\(\,\pm\,\)0.31",126.05268007301493 | 0.31177109564704564
+15,wine/a,host_peak_gib,"21.05\(\,\pm\,\)0.00",21.048048655208333 | 0.001189918559249844
+15,wine/a,sampled_vram_peak_gib,28.81,28.8125
+15,wine/b,training_seconds,"65.49\(\,\pm\,\)0.06",65.48891532933332 | 0.05661148236535223
+15,wine/b,total_seconds,"117.83\(\,\pm\,\)0.26",117.82581558566666 | 0.2557970711481091
+15,wine/b,process_wall_seconds,"120.49\(\,\pm\,\)0.39",120.49389608600177 | 0.3865523960990951
+15,wine/b,host_peak_gib,"20.91\(\,\pm\,\)0.00",20.912218729622396 | 0.0010533285605922027
+15,wine/b,sampled_vram_peak_gib,27.69,27.6875
+15,wine/c,training_seconds,"64.66\(\,\pm\,\)0.06",64.656255163 | 0.06029400243582355
+15,wine/c,total_seconds,"116.94\(\,\pm\,\)0.01",116.93773303733333 | 0.007509352302184888
+15,wine/c,process_wall_seconds,"119.72\(\,\pm\,\)0.03",119.72337488063688 | 0.03252442787762979
+15,wine/c,host_peak_gib,"20.97\(\,\pm\,\)0.01",20.965286254915366 | 0.005849077915844445
+15,wine/c,sampled_vram_peak_gib,27.56,27.5625
+16,n1000/s256,N,1000,1000
+16,n1000/s256,slots,256,256
+16,n1000/s256,blocks,4,4
+16,n1000/s256,tail,232,232
+16,n1000/s256,training_seconds,"165.93\(\,\pm\,\)0.34",165.92779864766666 | 0.34332795274800076
+16,n1000/s256,total_seconds,"239.61\(\,\pm\,\)0.59",239.610522175 | 0.585172435437567
+16,n1000/s256,process_wall_seconds,"242.42\(\,\pm\,\)0.51",242.4210287979998 | 0.5130554614741196
+16,n1000/s256,host_peak_gib,"21.88\(\,\pm\,\)0.01",21.87909189860026 | 0.005747373289901618
+16,n1000/s256,sampled_vram_peak_gib,26.8125,26.8125
+16,n1000/s256,最低一致率,100.00,100.0
+16,n1000/s1024,N,1000,1000
+16,n1000/s1024,slots,1024,1024
+16,n1000/s1024,blocks,1,1
+16,n1000/s1024,tail,1000,1000
+16,n1000/s1024,training_seconds,"46.32\(\,\pm\,\)0.04",46.315544728 | 0.04382344749729108
+16,n1000/s1024,total_seconds,"105.82\(\,\pm\,\)0.06",105.82295918333334 | 0.05601166177983852
+16,n1000/s1024,process_wall_seconds,"108.96\(\,\pm\,\)0.22",108.95676406965747 | 0.21512810540075514
+16,n1000/s1024,host_peak_gib,"28.29\(\,\pm\,\)0.01",28.29381434124349 | 0.00660077819393261
+16,n1000/s1024,sampled_vram_peak_gib,37.0625,37.0625
+16,n1000/s1024,最低一致率,100.00,100.0
+16,n5000/s1024,N,5000,5000
+16,n5000/s1024,slots,1024,1024
+16,n5000/s1024,blocks,5,5
+16,n5000/s1024,tail,904,904
+16,n5000/s1024,training_seconds,"219.02\(\,\pm\,\)0.27",219.01759167133335 | 0.2705490028225285
+16,n5000/s1024,total_seconds,"316.95\(\,\pm\,\)0.26",316.94542517133334 | 0.2623593501378235
+16,n5000/s1024,process_wall_seconds,"320.14\(\,\pm\,\)0.38",320.14356134601013 | 0.37559364039714954
+16,n5000/s1024,host_peak_gib,"30.78\(\,\pm\,\)0.01",30.780956268294272 | 0.005782351280237053
+16,n5000/s1024,sampled_vram_peak_gib,37.0625,37.0625
+16,n5000/s1024,最低一致率,100.00,100.0
+16,n10000/s1024,N,10000,10000
+16,n10000/s1024,slots,1024,1024
+16,n10000/s1024,blocks,10,10
+16,n10000/s1024,tail,784,784
+16,n10000/s1024,training_seconds,"435.19\(\,\pm\,\)0.52",435.193867844 | 0.5190798455406658
+16,n10000/s1024,total_seconds,"580.75\(\,\pm\,\)0.74",580.746045553 | 0.7364548201106159
+16,n10000/s1024,process_wall_seconds,"584.07\(\,\pm\,\)0.56",584.0685038133137 | 0.5578611048750469
+16,n10000/s1024,host_peak_gib,"33.84\(\,\pm\,\)0.01",33.836071014420575 | 0.009948631740684024
+16,n10000/s1024,sampled_vram_peak_gib,37.1250,37.125
+16,n10000/s1024,最低一致率,99.99,99.99
+17,iris/uniform,plaintext_acc_pct/original,94.67,94.66666666666667
+17,iris/uniform,plaintext_acc_pct/mean,"69.47\(\,\pm\,\)15.00",69.46666666666667 | 14.999259240968465
+17,iris/uniform,plaintext_acc_pct/min,54.67--86.00,54.666666666666664 | 86.0
+17,iris/uniform,plaintext_sse/original,246.66,246.6565119590733
+17,iris/uniform,plaintext_sse/mean,"480.31\(\,\pm\,\)299.83",480.31079232489446 | 299.83478189498607
+17,iris/uniform,plaintext_sse/min,251.16--855.53,251.1577124248149 | 855.5289024002899
+17,iris/first_k,plaintext_acc_pct/original,54.67,54.666666666666664
+17,iris/first_k,plaintext_acc_pct/mean,"70.40\(\,\pm\,\)13.05",70.39999999999999 | 13.052032621609383
+17,iris/first_k,plaintext_acc_pct/min,56.00--86.00,56.00000000000001 | 86.0
+17,iris/first_k,plaintext_sse/original,783.92,783.9151552887777
+17,iris/first_k,plaintext_sse/mean,"356.84\(\,\pm\,\)175.97",356.8427082954666 | 175.97060498763693
+17,iris/first_k,plaintext_sse/min,234.79--643.97,234.78565570491324 | 643.9685432786952
+17,iris/random,plaintext_acc_pct/original,50.00,50.0
+17,iris/random,plaintext_acc_pct/mean,"79.60\(\,\pm\,\)10.38",79.60000000000001 | 10.377325709877708
+17,iris/random,plaintext_acc_pct/min,62.67--90.00,62.66666666666667 | 90.0
+17,iris/random,plaintext_sse/original,676.93,676.9275638880129
+17,iris/random,plaintext_sse/mean,"300.05\(\,\pm\,\)121.39",300.0488320152347 | 121.39440233671384
+17,iris/random,plaintext_sse/min,190.51--507.07,190.5060664078692 | 507.06569601702995
+17,iris/kmeans++,plaintext_acc_pct/original,86.67,86.66666666666667
+17,iris/kmeans++,plaintext_acc_pct/mean,"79.07\(\,\pm\,\)14.40",79.06666666666668 | 14.403703227526826
+17,iris/kmeans++,plaintext_acc_pct/min,53.33--86.67,53.333333333333336 | 86.66666666666667
+17,iris/kmeans++,plaintext_sse/original,246.30,246.3033467367315
+17,iris/kmeans++,plaintext_sse/mean,"240.48\(\,\pm\,\)29.95",240.48228731377935 | 29.951722885280063
+17,iris/kmeans++,plaintext_sse/min,206.19--271.00,206.19080059885306 | 270.9992479567764
+17,wine/uniform,plaintext_acc_pct/original,74.72,74.71910112359551
+17,wine/uniform,plaintext_acc_pct/mean,"74.72\(\,\pm\,\)10.95",74.71910112359551 | 10.951454320010074
+17,wine/uniform,plaintext_acc_pct/min,57.30--84.83,57.30337078651685 | 84.8314606741573
+17,wine/uniform,plaintext_sse/original,1713.29,1713.2903045105709
+17,wine/uniform,plaintext_sse/mean,"2022.98\(\,\pm\,\)154.47",2022.9823530841477 | 154.47022739651234
+17,wine/uniform,plaintext_sse/min,1788.00--2188.07,1787.99511863086 | 2188.073782103741
+17,wine/first_k,plaintext_acc_pct/original,64.04,64.04494382022472
+17,wine/first_k,plaintext_acc_pct/mean,"64.83\(\,\pm\,\)11.30",64.8314606741573 | 11.303169743783632
+17,wine/first_k,plaintext_acc_pct/min,56.18--82.02,56.17977528089888 | 82.02247191011236
+17,wine/first_k,plaintext_sse/original,2365.87,2365.869007587227
+17,wine/first_k,plaintext_sse/mean,"1953.17\(\,\pm\,\)204.85",1953.1741595711835 | 204.8516239727513
+17,wine/first_k,plaintext_sse/min,1677.87--2242.93,1677.8746158641115 | 2242.934624136055
+17,wine/random,plaintext_acc_pct/original,70.22,70.2247191011236
+17,wine/random,plaintext_acc_pct/mean,"72.58\(\,\pm\,\)6.09",72.58426966292136 | 6.094923080950793
+17,wine/random,plaintext_acc_pct/min,67.42--79.78,67.41573033707866 | 79.7752808988764
+17,wine/random,plaintext_sse/original,2055.26,2055.264232111423
+17,wine/random,plaintext_sse/mean,"1943.99\(\,\pm\,\)217.40",1943.994755315028 | 217.40200589071475
+17,wine/random,plaintext_sse/min,1756.22--2258.52,1756.2159238482905 | 2258.5173840420794
+17,wine/kmeans++,plaintext_acc_pct/original,60.67,60.67415730337079
+17,wine/kmeans++,plaintext_acc_pct/mean,"70.67\(\,\pm\,\)14.90",70.67415730337079 | 14.90300246220832
+17,wine/kmeans++,plaintext_acc_pct/min,56.74--90.45,56.74157303370787 | 90.4494382022472
+17,wine/kmeans++,plaintext_sse/original,2206.76,2206.7607205501895
+17,wine/kmeans++,plaintext_sse/mean,"1819.16\(\,\pm\,\)196.60",1819.1649141153782 | 196.60135699561158
+17,wine/kmeans++,plaintext_sse/min,1612.58--2111.52,1612.5796811829446 | 2111.5161052252324
+17,breast_cancer/uniform,plaintext_acc_pct/original,90.86,90.86115992970123
+17,breast_cancer/uniform,plaintext_acc_pct/mean,"84.01\(\,\pm\,\)6.84",84.00702987697716 | 6.84398329652751
+17,breast_cancer/uniform,plaintext_acc_pct/min,76.80--95.25,76.80140597539543 | 95.2548330404218
+17,breast_cancer/uniform,plaintext_sse/original,11902.31,11902.31290802891
+17,breast_cancer/uniform,plaintext_sse/mean,"14566.87\(\,\pm\,\)1255.06",14566.87351361539 | 1255.0623752639162
+17,breast_cancer/uniform,plaintext_sse/min,13188.09--16031.29,13188.089569084967 | 16031.291581554822
+17,breast_cancer/first_k,plaintext_acc_pct/original,84.18,84.18277680140598
+17,breast_cancer/first_k,plaintext_acc_pct/mean,"76.70\(\,\pm\,\)14.00",76.69595782073814 | 14.00340200828258
+17,breast_cancer/first_k,plaintext_acc_pct/min,58.35--90.16,58.34797891036907 | 90.15817223198594
+17,breast_cancer/first_k,plaintext_sse/original,13623.55,13623.55034577533
+17,breast_cancer/first_k,plaintext_sse/mean,"14753.96\(\,\pm\,\)1816.19",14753.956414465862 | 1816.1872064968131
+17,breast_cancer/first_k,plaintext_sse/min,12672.93--16853.90,12672.925258158275 | 16853.90300558554
+17,breast_cancer/random,plaintext_acc_pct/original,92.62,92.61862917398945
+17,breast_cancer/random,plaintext_acc_pct/mean,"75.96\(\,\pm\,\)14.80",75.95782073813709 | 14.795866260417558
+17,breast_cancer/random,plaintext_acc_pct/min,57.29--93.32,57.29349736379613 | 93.32161687170475
+17,breast_cancer/random,plaintext_sse/original,13608.92,13608.918980861004
+17,breast_cancer/random,plaintext_sse/mean,"14609.84\(\,\pm\,\)1064.88",14609.837391188667 | 1064.8834054438576
+17,breast_cancer/random,plaintext_sse/min,12806.20--15639.21,12806.200651475783 | 15639.208024943704
+17,breast_cancer/kmeans++,plaintext_acc_pct/original,78.03,78.03163444639719
+17,breast_cancer/kmeans++,plaintext_acc_pct/mean,"82.92\(\,\pm\,\)17.44",82.91739894551846 | 17.439019373676906
+17,breast_cancer/kmeans++,plaintext_acc_pct/min,52.37--93.85,52.3725834797891 | 93.84885764499121
+17,breast_cancer/kmeans++,plaintext_sse/original,14680.55,14680.554455191017
+17,breast_cancer/kmeans++,plaintext_sse/mean,"13950.73\(\,\pm\,\)1217.75",13950.726647664806 | 1217.7487135733174
+17,breast_cancer/kmeans++,plaintext_sse/min,12953.91--15319.39,12953.911974582174 | 15319.388876459729
+18,两种机制,样本、维度与簇数,800 个二维样本，两个质心,800
+18,COPPk-means,初始行与种子,first\_k，0、1,0 | 1
+18,COPPk-means,更新轮数及分配次数,10（含末次分配共 11 次分配）,10 | 11
+18,COPPk-means,环维数,CPU，Lattigo，残余环 32768、自举环 65536,32768 | 65536
+18,COPPk-means,独立标签匹配,800/800（100\%）,800 | 800 | 100.0
+18,COPPk-means,更新与终态时间,844.531／55.060,844.5308570290001 | 55.060008762
+18,COPPk-means,应用与进程时间,899.592／982.691,899.592038434 | 982.6905020559207
+18,Gaussian CKKS,初始行与种子,kmeans++，种子 29，464、214,29 | 464 | 214
+18,Gaussian CKKS,更新轮数及分配次数,5,5
+18,Gaussian CKKS,环维数,双 GPU，FIDESlib，环维数 131072,131072
+18,Gaussian CKKS,独立标签匹配,795/800（99.375\%）,795 | 800 | 99.375
+18,Gaussian CKKS,更新与终态时间,13.668／0.763,13.668122708 | 0.76283317699999997
+18,Gaussian CKKS,应用与进程时间,58.422／60.930,58.422107146999998 | 60.92970684700413
+S1,iris,选择偏差,0.00,0.0
+S1,iris,MAPE,0.63,0.6305190109285249
+S1,iris,校准墙钟,264.788,264.7883519753814
+S1,wine,选择偏差,3.00,3.0019506064704604
+S1,wine,MAPE,11.03,11.027712417121917
+S1,wine,校准墙钟,454.096,454.0959275588393
+S2,iris,primitive_mape_pct,8.64,8.635732729449915
+S2,iris,full_mape_pct,0.63,0.6305190109285264
+S2,iris,improvement_s,0.0308,0.030768029600000357
+S2,iris,gate_s,0.0161,0.016116904228000002
+S2,wine,primitive_mape_pct,10.45,10.453549303969044
+S2,wine,full_mape_pct,11.03,11.027712417121917
+S2,wine,improvement_s,0.2297,0.2296766376000008
+S2,wine,gate_s,0.3857,0.3856915213356067
+S3,iris/legacy,centroid_update_seconds,8.038 \(\pm\) 0.040,8.038455279666668 | 0.04023730963680224
+S3,iris/legacy,training_seconds,17.293 \(\pm\) 0.105,17.292762980666666 | 0.10531275102570681
+S3,iris/legacy,process_wall_seconds,55.255 \(\pm\) 0.265,55.25488828122616 | 0.2653755407232369
+S3,iris/joint,centroid_update_seconds,7.858 \(\pm\) 0.055,7.85826331 | 0.054817056296768335
+S3,iris/joint,training_seconds,17.112 \(\pm\) 0.118,17.111919823 | 0.11798576129523014
+S3,iris/joint,process_wall_seconds,55.105 \(\pm\) 0.281,55.10484752959261 | 0.28078117464677493
+S3,iris/grouped_g1,centroid_update_seconds,8.605 \(\pm\) 0.071,8.605275432666666 | 0.0711740125947994
+S3,iris/grouped_g1,training_seconds,17.940 \(\pm\) 0.112,17.940178995666667 | 0.11164956234913131
+S3,iris/grouped_g1,process_wall_seconds,56.090 \(\pm\) 0.322,56.089840884009995 | 0.3220548125931458
+S3,iris/grouped_g2,centroid_update_seconds,8.203 \(\pm\) 0.044,8.202650257333334 | 0.04432702000033802
+S3,iris/grouped_g2,training_seconds,17.460 \(\pm\) 0.092,17.459500442666666 | 0.09229831417058466
+S3,iris/grouped_g2,process_wall_seconds,55.322 \(\pm\) 0.205,55.32229612519344 | 0.20482641244020064
+S3,iris/auto,centroid_update_seconds,7.843 \(\pm\) 0.045,7.8431349133333335 | 0.04497160383539966
+S3,iris/auto,training_seconds,17.104 \(\pm\) 0.072,17.103658891 | 0.07235401942008461
+S3,iris/auto,process_wall_seconds,55.071 \(\pm\) 0.177,55.07077126173923 | 0.1765581692901695
+S3,wine/legacy,centroid_update_seconds,22.497 \(\pm\) 0.993,22.49671679933333 | 0.9934935448365607
+S3,wine/legacy,training_seconds,44.566 \(\pm\) 2.044,44.566470542333334 | 2.044479415236643
+S3,wine/legacy,process_wall_seconds,93.212 \(\pm\) 2.263,93.21213001323243 | 2.2633851950137753
+S3,wine/joint,centroid_update_seconds,22.269 \(\pm\) 0.503,22.269259935 | 0.5034522400094205
+S3,wine/joint,training_seconds,44.135 \(\pm\) 1.125,44.135336566333336 | 1.1245835869782597
+S3,wine/joint,process_wall_seconds,93.215 \(\pm\) 1.134,93.21500626516838 | 1.134022767442111
+S3,wine/grouped_g1,centroid_update_seconds,22.870 \(\pm\) 0.470,22.870195186 | 0.46955016084850065
+S3,wine/grouped_g1,training_seconds,44.416 \(\pm\) 0.875,44.416369679333336 | 0.8753916044020277
+S3,wine/grouped_g1,process_wall_seconds,93.438 \(\pm\) 1.771,93.43817905771236 | 1.771420453322667
+S3,wine/grouped_g2,centroid_update_seconds,21.841 \(\pm\) 0.052,21.84105899633333 | 0.052428288523413046
+S3,wine/grouped_g2,training_seconds,42.955 \(\pm\) 0.117,42.955142091 | 0.11715606158804502
+S3,wine/grouped_g2,process_wall_seconds,91.488 \(\pm\) 0.091,91.48752044265468 | 0.09119706195439926
+S3,wine/auto,centroid_update_seconds,21.729 \(\pm\) 0.065,21.729020567333333 | 0.06484253148675777
+S3,wine/auto,training_seconds,43.006 \(\pm\) 0.133,43.005902191333334 | 0.13338014320107702
+S3,wine/auto,process_wall_seconds,91.431 \(\pm\) 0.377,91.43114981334656 | 0.3767844947396988
+S4,iris/legacy,measured_baseline_minus_auto_wall_s,0.1841,0.18411701948692638
+S4,iris/legacy,strict_break_even_measured,1439,1439
+S4,iris/joint,measured_baseline_minus_auto_wall_s,0.0341,0.03407626785337925
+S4,iris/joint,strict_break_even_measured,7771,7771
+S4,wine/legacy,measured_baseline_minus_auto_wall_s,1.7810,1.7809801998858603
+S4,wine/legacy,strict_break_even_measured,255,255
+S4,wine/joint,measured_baseline_minus_auto_wall_s,1.7839,1.7838564518218192
+S4,wine/joint,strict_break_even_measured,255,255

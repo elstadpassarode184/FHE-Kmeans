@@ -1,0 +1,9 @@
+\begin{table}[H]\centering\small
+\caption{Historical amortization estimates for two fixed layouts. The per-run difference is fixed minus automatic full-process time. The run count is the smallest integer for which Eq.~\eqref{eq:supp-amort} gives a positive net saving. Run counts are calculated using unrounded timing differences.}\label{supp:amort}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+ & \multicolumn{2}{c}{Fixed per-cluster baseline} & \multicolumn{2}{c}{Fixed joint baseline}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Dataset & Difference (s/run) & Run count & Difference (s/run) & Run count\\\midrule
+Iris & 0.1841 & 1439 & 0.0341 & 7771\\
+Wine & 1.7810 & 255 & 1.7839 & 255\\\bottomrule
+\end{tabular}\end{table}

@@ -1,0 +1,16 @@
+\begin{table*}[!tbp]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Quality and centroid displacement at iterations 5 and 20 of the exact Gaussian plaintext update}\label{tab:plaintext-trajectory}
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{SSE} & \multicolumn{2}{c}{ACC (\%)} & \multicolumn{2}{c}{Centroid displacement} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}Dataset & Iteration 5 & Iteration 20 & Iteration 5 & Iteration 20 & Iteration 5 & Iteration 20 \\
+\midrule
+Iris & 246.66 & 522.51 & 94.67 & 69.33 & 0.23795 & 0.06261 \\
+Wine & 1713.29 & 2255.80 & 74.72 & 71.35 & 0.62575 & 0.02875 \\
+Breast Cancer & 11902.31 & 16144.08 & 90.86 & 86.99 & 1.02145 & 0.02569 \\
+\bottomrule
+\end{tabular}
+\end{table*}

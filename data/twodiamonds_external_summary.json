@@ -1,0 +1,25 @@
+{
+  "run": "twodiamonds_firstk_t10_02",
+  "n": 800,
+  "scale": 4.552812317677943,
+  "source_sha256": "a16f89647f0c5d20f1ab11efcb4059f4f3848933d07d091ac435da512b3dc7f4",
+  "adapted_sha256": "a17bbf857e9b86872424b728d5a15a8d3fdd35a4df5e21f7557335789f9dc588",
+  "result_sha256": "4a2e53c612e4c19083550855673d593ab24793582b0d56e3947da323be31178f",
+  "assignments_sha256": "e4083fd061926f6246db394f353c5b1776420de67a86e1a3328dfd93cd8695e8",
+  "confusion_pred_by_truth": [
+    [
+      400,
+      0
+    ],
+    [
+      0,
+      400
+    ]
+  ],
+  "identity_correct": 800,
+  "swapped_correct": 0,
+  "acc_pct": 100.0,
+  "author_reported_acc": 0,
+  "max_scaled_coordinate_difference": 2.220446049250313e-16,
+  "min_score_gap": 0.8089326556040721
+}

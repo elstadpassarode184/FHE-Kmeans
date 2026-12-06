@@ -1,0 +1,16 @@
+\begin{table}[H]\centering\small
+\caption{Measured execution times in the later batch (seconds, mean \(\pm\) sample standard deviation over three runs per entry). Parentheses identify the layout used by automatic selection.}\label{supp:five}
+\begin{tabular}{@{}ll rrr@{}}\toprule
+Dataset & Layout & \colhead{Five-iteration\\centroid stage} & \colhead{Five-iteration\\training} & \colhead{Full-process\\wall time}\\\midrule
+Iris & Per-cluster & 8.038 \(\pm\) 0.040 & 17.293 \(\pm\) 0.105 & 55.255 \(\pm\) 0.265\\
+ & Joint & 7.858 \(\pm\) 0.055 & 17.112 \(\pm\) 0.118 & 55.105 \(\pm\) 0.281\\
+ & Grouped \(G=1\) & 8.605 \(\pm\) 0.071 & 17.940 \(\pm\) 0.112 & 56.090 \(\pm\) 0.322\\
+ & Grouped \(G=2\) & 8.203 \(\pm\) 0.044 & 17.460 \(\pm\) 0.092 & 55.322 \(\pm\) 0.205\\
+ & Automatic (joint) & 7.843 \(\pm\) 0.045 & 17.104 \(\pm\) 0.072 & 55.071 \(\pm\) 0.177\\
+\addlinespace
+Wine & Per-cluster & 22.497 \(\pm\) 0.993 & 44.566 \(\pm\) 2.044 & 93.212 \(\pm\) 2.263\\
+ & Joint & 22.269 \(\pm\) 0.503 & 44.135 \(\pm\) 1.125 & 93.215 \(\pm\) 1.134\\
+ & Grouped \(G=1\) & 22.870 \(\pm\) 0.470 & 44.416 \(\pm\) 0.875 & 93.438 \(\pm\) 1.771\\
+ & Grouped \(G=2\) & 21.841 \(\pm\) 0.052 & 42.955 \(\pm\) 0.117 & 91.488 \(\pm\) 0.091\\
+ & Automatic (per-cluster) & 21.729 \(\pm\) 0.065 & 43.006 \(\pm\) 0.133 & 91.431 \(\pm\) 0.377\\
+\bottomrule\end{tabular}\end{table}

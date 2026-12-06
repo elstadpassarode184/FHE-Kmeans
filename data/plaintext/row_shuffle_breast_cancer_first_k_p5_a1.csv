@@ -1,0 +1,2 @@
+dataset,init_mode,seed,initial_indices,samples,features,clusters,iterations,relaxation,gamma,plaintext_sse,plaintext_acc_pct
+breast_cancer,first_k,0,0;1,569,30,2,5,0.29999999999999999,0.018261128479792575,12672.925258158275,87.346221441124783

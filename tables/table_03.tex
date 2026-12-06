@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering\small\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{3pt}
+\caption{Application-level calls per iteration for a single block. Both paths store one compact centroid ciphertext and enable both weight and centroid bootstrapping. Joint normalization covers all centroids. Both products are ciphertext multiplications.}\label{tab:t03}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcc@{}}
+\toprule
+Operation & \shortstack{Per-cluster\\normalization} & \shortstack{Joint\\normalization}\\ \midrule
+Reciprocal polynomial evaluation & \(K\) & 1\\
+Final normalization product & \(KD\) & 1\\
+Feature--weight product & \(KD\) & \(KD\)\\
+Weight bootstrap & \(K\) & \(K\)\\
+Centroid state bootstrap & 1 & 1\\
+\bottomrule
+\end{tabular*}
+\end{table}

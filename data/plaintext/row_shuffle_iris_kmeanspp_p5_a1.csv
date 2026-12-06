@@ -1,0 +1,2 @@
+dataset,init_mode,seed,initial_indices,samples,features,clusters,iterations,relaxation,gamma,plaintext_sse,plaintext_acc_pct
+iris,kmeans++,1,20;22;74,150,4,3,5,0.29999999999999999,0.17821670004768556,270.9992479567764,85.333333333333343

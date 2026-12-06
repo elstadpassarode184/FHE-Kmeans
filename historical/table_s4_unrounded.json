@@ -1,0 +1,153 @@
+{
+  "inputs": {
+    "iris": {
+      "raw_sha256": "d77b7bf7778fb192dc4e272735d2894f004ef2ab0fa1903512eed1191d746231",
+      "observations": {
+        "legacy": [
+          {
+            "id": "pipeline5pf_iris_20261013_iris_r1_legacy",
+            "wall_s": "55.154209576547146"
+          },
+          {
+            "id": "pipeline5pf_iris_20261013_iris_r2_legacy",
+            "wall_s": "55.054584408178926"
+          },
+          {
+            "id": "pipeline5pf_iris_20261013_iris_r3_legacy",
+            "wall_s": "55.5558708589524"
+          }
+        ],
+        "joint": [
+          {
+            "id": "pipeline5pf_iris_20261013_iris_r1_joint",
+            "wall_s": "55.15242187678814"
+          },
+          {
+            "id": "pipeline5pf_iris_20261013_iris_r2_joint",
+            "wall_s": "54.803318426944315"
+          },
+          {
+            "id": "pipeline5pf_iris_20261013_iris_r3_joint",
+            "wall_s": "55.358802285045385"
+          }
+        ],
+        "auto": [
+          {
+            "id": "pipeline5pf_iris_20261013_iris_r1_auto",
+            "wall_s": "54.902912956662476"
+          },
+          {
+            "id": "pipeline5pf_iris_20261013_iris_r2_auto",
+            "wall_s": "55.25490260589868"
+          },
+          {
+            "id": "pipeline5pf_iris_20261013_iris_r3_auto",
+            "wall_s": "55.05449822265655"
+          }
+        ]
+      }
+    },
+    "wine": {
+      "raw_sha256": "b739d7421c14811dce08242bc61dff012d6b61f23a0635fa5c214c3864ea151a",
+      "observations": {
+        "legacy": [
+          {
+            "id": "pipeline5pf_wine_20261013_wine_r1_legacy",
+            "wall_s": "92.7592953061685"
+          },
+          {
+            "id": "pipeline5pf_wine_20261013_wine_r2_legacy",
+            "wall_s": "91.20939549058676"
+          },
+          {
+            "id": "pipeline5pf_wine_20261013_wine_r3_legacy",
+            "wall_s": "95.66769924294204"
+          }
+        ],
+        "joint": [
+          {
+            "id": "pipeline5pf_wine_20261013_wine_r1_joint",
+            "wall_s": "94.16995485126972"
+          },
+          {
+            "id": "pipeline5pf_wine_20261013_wine_r2_joint",
+            "wall_s": "91.96160508412868"
+          },
+          {
+            "id": "pipeline5pf_wine_20261013_wine_r3_joint",
+            "wall_s": "93.51345886010677"
+          }
+        ],
+        "auto": [
+          {
+            "id": "pipeline5pf_wine_20261013_wine_r1_auto",
+            "wall_s": "91.17300982307643"
+          },
+          {
+            "id": "pipeline5pf_wine_20261013_wine_r2_auto",
+            "wall_s": "91.86351729370654"
+          },
+          {
+            "id": "pipeline5pf_wine_20261013_wine_r3_auto",
+            "wall_s": "91.25692232325673"
+          }
+        ]
+      }
+    }
+  },
+  "calibration_file_sha256": "9faf549661d00d1ab5149e1bdaa87962d1b04ff72b763f380209bf02916751d1",
+  "computed": [
+    {
+      "dataset": "iris",
+      "reference": "legacy",
+      "mean_fixed_s": "55.25488828122616",
+      "mean_auto_s": "55.07077126173923",
+      "unrounded_difference_s": "0.18411701948692638",
+      "printed_difference_s": "0.1841",
+      "outer_calibration_s": "264.7883519753814",
+      "last_nonpositive_run": 1438,
+      "net_s_at_previous": "-0.028077953188",
+      "first_positive_run": 1439,
+      "net_s_at_first_positive": "0.156039066299"
+    },
+    {
+      "dataset": "iris",
+      "reference": "joint",
+      "mean_fixed_s": "55.10484752959261",
+      "mean_auto_s": "55.07077126173923",
+      "unrounded_difference_s": "0.03407626785337925",
+      "printed_difference_s": "0.0341",
+      "outer_calibration_s": "264.7883519753814",
+      "last_nonpositive_run": 7770,
+      "net_s_at_previous": "-0.015750754634",
+      "first_positive_run": 7771,
+      "net_s_at_first_positive": "0.018325513219"
+    },
+    {
+      "dataset": "wine",
+      "reference": "legacy",
+      "mean_fixed_s": "93.21213001323243",
+      "mean_auto_s": "91.43114981334656",
+      "unrounded_difference_s": "1.7809801998858603",
+      "printed_difference_s": "1.7810",
+      "outer_calibration_s": "454.0959275588393",
+      "last_nonpositive_run": 254,
+      "net_s_at_previous": "-1.726956787829",
+      "first_positive_run": 255,
+      "net_s_at_first_positive": "0.054023412057"
+    },
+    {
+      "dataset": "wine",
+      "reference": "joint",
+      "mean_fixed_s": "93.21500626516838",
+      "mean_auto_s": "91.43114981334656",
+      "unrounded_difference_s": "1.7838564518218192",
+      "printed_difference_s": "1.7839",
+      "outer_calibration_s": "454.0959275588393",
+      "last_nonpositive_run": 254,
+      "net_s_at_previous": "-0.996388796096",
+      "first_positive_run": 255,
+      "net_s_at_first_positive": "0.787467655726"
+    }
+  ]
+}

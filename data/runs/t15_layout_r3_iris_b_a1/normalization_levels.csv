@@ -1,0 +1,11 @@
+iteration,normalization,stage,level,noise_scale_degree
+0,legacy,input,0,1
+0,legacy,output,21,2
+1,legacy,input,21,2
+1,legacy,output,21,2
+2,legacy,input,21,2
+2,legacy,output,21,2
+3,legacy,input,21,2
+3,legacy,output,21,2
+4,legacy,input,21,2
+4,legacy,output,21,2

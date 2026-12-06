@@ -1,0 +1,22 @@
+\begin{table}[!tbp]
+\centering\small
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{CKKS parameters used in our encrypted runs}\label{tab:t04}
+\begin{tabular}{@{}lr@{}}
+\toprule
+Parameter & Setting \\
+\midrule
+Security setting & HEStd\_128\_classic \\
+Secret distribution & UNIFORM\_TERNARY \\
+Ring dimension / multiplicative depth & 131072 / 38 \\
+Scaling / first modulus & 59 bits / 60 bits \\
+Scaling technique & FLEXIBLEAUTO \\
+Bootstrapping level budget & \([4,4]\) \\
+Levels available after bootstrapping & 16 \\
+Active slots & 256 or 1024 \\
+\(Q\) partitions for hybrid key switching & 3 \\
+Primes in the \(Q\) chain / auxiliary \(P\) basis & 39 / 13 \\
+\bottomrule
+\end{tabular}
+\end{table}

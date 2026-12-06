@@ -1,0 +1,22 @@
+\begin{table*}[t]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.12}
+\caption{Update rules, centroid layouts, and blocking strategies in encrypted clustering}\label{tab:t01}
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.135}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.423}}
+  >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.442}}@{}}
+\toprule
+Work & Update or computation & Relation to this work \\
+\midrule
+Cheon et al.~\citep{ref02} & Sample starting points and weight all samples with a polynomial kernel. & Both methods use all samples at each update. We move each centroid a fixed fraction of the way toward its Gaussian-weighted mean. \\
+Hegde et al. & Independently reproduce the algorithm of Cheon et al.~\citep{ref21}. Their code compacts points for refresh, sums numerators and denominators across ciphertexts, then uses a packed reciprocal and a final multiplication~\citep{ref24}. & Their code restores the segmented layout after refresh and requires equal sample counts across input blocks~\citep{ref24}. We retain contiguous coordinates across iterations and mask padding in a partial final block. \\
+Yang et al. & Apply the stabilized update for hard assignments~\citep{ref17} and bootstrap all centroids together before unpacking by dimension~\citep{ref03}. & Their mini-batch variant updates after each batch. We compute continuous weights independently for each centroid and use the same centroids for all blocks in an iteration. \\
+Zhang et al.~\citep{ref09} & Split records by feature and cluster subvectors at corresponding positions separately. & We split by sample, retain every feature, and use all blocks to update one set of centroids. \\
+Kim et al.~\citep{ref07} & Use probabilistic assignments and a Newton approximation in a GPU-based encrypted explanation pipeline. & We measure training time and full-process time for Gaussian-weighted clustering itself. \\
+This work & Keep centroid coordinates contiguous across iterations and align each weight sum with its centroid's coordinates for normalization. & We time both backends on the same updates, compare layouts using the same executable, and test full-data updates with a partial final block at fixed slot capacity. \\
+\bottomrule
+\end{tabular}
+\end{table*}
